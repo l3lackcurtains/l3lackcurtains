@@ -95,6 +95,8 @@ A dozen years shipping production systems across AI, fintech, blockchain and dis
   AI resume optimizer, job tracker and application pipeline with BYOK.
 - **[trading-ops](https://github.com/l3lackcurtains/trading-ops)** · `Python · Claude Code`  
   Agentic trading workspace: slash-command scans of stocks, crypto, FX and commodities with structured verdicts.
+- **[Jod](https://github.com/l3lackcurtains/jod)** · `JavaScript · Claude Code`  
+  Engineering workflow plugin for Claude Code: scope fencing, drift alarms and evidence-gated shipping across plan → build → test → review → ship.
 
 **P2P & protocols**
 - **[Driftboard](https://github.com/l3lackcurtains/driftboard)** · `Rust · iroh · Automerge · Tauri`  
