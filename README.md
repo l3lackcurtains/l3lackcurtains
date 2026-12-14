@@ -105,17 +105,15 @@ A dozen years shipping production systems across AI, fintech, blockchain and dis
 **Nepali developer ecosystem**
 - **[Nepali Dev Toolkit](https://github.com/l3lackcurtains?tab=repositories&q=nepali)** · `TypeScript · Dart`  
   7 open-source libraries for dates, NLP, tax, geo, ID validation, numbers and units.
-| **[Gupt](https://github.com/besoeasy/gupt)** | Vue · Nostr · WebRTC · Electron | Self-hosted, E2E encrypted messenger — anonymous, no accounts, runs on Nostr relays with P2P voice/video calls. Privacy-first alternative to Telegram & Signal |
 
 ---
 
 ### Stats
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=l3lackcurtains&theme=github-compact&hide_border=true&area=true" width="100%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=l3lackcurtains&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=l3lackcurtains&layout=compact&theme=github_dark&hide_border=true" height="165"/>
 </p>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=l3lackcurtains&theme=github_dark" height="140"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=l3lackcurtains&theme=github_dark" height="140"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=l3lackcurtains&theme=github_dark&utcOffset=5.75" height="140"/>
+  <img src="https://streak-stats.demolab.com?user=l3lackcurtains&theme=github-dark&hide_border=true" height="165"/>
 </p>
