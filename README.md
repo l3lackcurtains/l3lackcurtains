@@ -1,6 +1,6 @@
 <h1 align="center">Madhav Poudel</h1>
 <p align="center">
-  <em>I don't pick a lane — I build the road.</em>
+  <em>AI systems engineer, from LLM agents down to the protocol layer.</em>
 </p>
 <p align="center">
   <a href="https://madhavpoudel.com.np">madhavpoudel.com.np</a> ·
@@ -10,9 +10,9 @@
 
 ---
 
-A dozen years shipping production systems across AI, fintech, blockchain, and distributed infrastructure. From HPC and smart contracts to encrypted messengers and agentic trading platforms — I work where the stack gets interesting.
+A dozen years shipping production systems across AI, fintech, blockchain and distributed infrastructure: HPC clustering, smart contracts, encrypted messengers, agentic trading platforms. I work where the stack gets interesting, usually on the distributed-systems part.
 
-**Currently shipping:** Software 3.0 @ crumet-tech
+**Currently:** CTO at Nepal AI Labs
 
 ---
 
@@ -52,13 +52,15 @@ A dozen years shipping production systems across AI, fintech, blockchain, and di
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-1C3C3C?style=flat)
 
-**Blockchain & Web3**  
+**Blockchain & P2P**  
 ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white)
 ![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=flat&logo=hardhat&logoColor=black)
 ![Ethers.js](https://img.shields.io/badge/Ethers.js-2535A0?style=flat&logo=ethers&logoColor=white)
 ![Anchor](https://img.shields.io/badge/Anchor-9945FF?style=flat&logo=solana&logoColor=white)
 ![Nostr](https://img.shields.io/badge/Nostr-8B5CF6?style=flat&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat&logo=webrtc&logoColor=white)
 
 **Infra & DevOps**  
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
@@ -80,6 +82,7 @@ A dozen years shipping production systems across AI, fintech, blockchain, and di
 | **[Nepali Dev Ecosystem](https://github.com/l3lackcurtains?tab=repositories&q=nepali)** | TypeScript · Dart | 7 open-source libs covering dates, NLP, tax, geo, ID validation, numbers & units for Nepal |
 | **[Jobs Optima](https://github.com/l3lackcurtains/jobs-optima)** | Next.js · NestJS · LLM · BullMQ | AI-powered resume optimizer, job tracker & application pipeline with BYOK |
 | **[trading-ops](https://github.com/l3lackcurtains/trading-ops)** | Python · Claude Code | Agentic trading workspace — slash-command scans for stocks, crypto, FX & commodities |
+| **[Driftboard](https://github.com/l3lackcurtains/driftboard)** | Rust · iroh · Automerge · Tauri | Serverless P2P collaborative whiteboard: offline-first, E2E encrypted images, no backend |
 | **[Gupt](https://github.com/besoeasy/gupt)** | Vue · Nostr · WebRTC · Electron | Self-hosted, E2E encrypted messenger — anonymous, no accounts, runs on Nostr relays with P2P voice/video calls. Privacy-first alternative to Telegram & Signal |
 
 ---
