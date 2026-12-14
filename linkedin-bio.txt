@@ -1,0 +1,25 @@
+👋 Hi, I'm Madhav, an AI systems engineer with a dozen years shipping production systems across AI, fintech, blockchain and distributed infrastructure.
+
+AI is the anchor, but I like the protocol layer too: LLM agents, RAG, MCP servers, P2P networking (iroh, Nostr, WebRTC), CRDTs, smart contracts and on-chain indexers.
+
+🚀 Currently CTO at Nepal AI Labs, shipping AI products for civic tech, education, media and climate. Before that: Cmerce (POS platform, 63 stores), Blipr AI (LLM platform), Netvrk (multi-chain systems, 3 years).
+
+🛠️ What I ship:
+
+→ 🤖 Agentic trading and research workspaces in Claude Code
+→ 🔒 Self-hosted E2E encrypted messenger on Nostr relays with WebRTC P2P calls
+→ 🧠 LLM platforms: RAG, multi-agent orchestration, MCP servers, multi-provider gateways
+→ 🧩 P2P systems: iroh transport, CRDT sync, offline-first apps
+→ 🗺️ An open-source toolkit for Nepali developers (dates, NLP, tax, geo, ID validation)
+→ ⚡ Parallel computing research: CUDA DBSCAN, 22× speedup, HiPC 2021
+
+💻 Tech Stack:
+TypeScript · Python · Go · Rust · Solidity · Dart
+Next.js · NestJS · FastAPI · Flutter · Electron
+PostgreSQL · MongoDB · Redis · Typesense · Milvus · Qdrant · BullMQ
+LLMs (Anthropic · OpenAI · Gemini · Groq · Mistral) · MCP
+Docker · Kubernetes · AWS · GCP · Kafka · Terraform
+
+🌐 I build whole systems, not just features: from CUDA kernels to smart contracts to AI agents.
+
+🤝 Let's connect → madhavpoudel.com.np
