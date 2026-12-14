@@ -1,6 +1,6 @@
 <h1 align="center">Madhav Poudel</h1>
 <p align="center">
-  <em>AI systems engineer, from LLM agents down to the protocol layer.</em>
+  <em>Software Engineer, from LLM agents down to the protocol layer.</em>
 </p>
 <p align="center">
   <a href="https://madhavpoudel.com.np">madhavpoudel.com.np</a> ·

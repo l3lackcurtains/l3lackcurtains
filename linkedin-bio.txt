@@ -1,4 +1,4 @@
-👋 Hi, I'm Madhav, an AI systems engineer with a dozen years shipping production systems across AI, fintech, blockchain and distributed infrastructure.
+👋 Hi, I'm Madhav, a Software Engineer with a dozen years shipping production systems across AI, fintech, blockchain and distributed infrastructure.
 
 AI is the anchor, but I like the protocol layer too: LLM agents, RAG, MCP servers, P2P networking (iroh, Nostr, WebRTC), CRDTs, smart contracts and on-chain indexers.
 
