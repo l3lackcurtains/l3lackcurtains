@@ -16,7 +16,39 @@ A dozen years shipping production systems across AI, fintech, blockchain and dis
 
 ---
 
+### Featured Projects
+
+**AI systems**
+- **[Jobs Optima](https://github.com/l3lackcurtains/jobs-optima)** · `Next.js · NestJS · LLM · BullMQ`  
+  AI resume optimizer, job tracker and application pipeline with BYOK.
+- **[trading-ops](https://github.com/l3lackcurtains/trading-ops)** · `Python · Claude Code`  
+  Agentic trading workspace: slash-command scans of stocks, crypto, FX and commodities with structured verdicts.
+- **[Jod](https://github.com/l3lackcurtains/jod)** · `JavaScript · Claude Code`  
+  Engineering workflow plugin for Claude Code: scope fencing, drift alarms and evidence-gated shipping across plan → build → test → review → ship.
+
+**P2P & protocols**
+- **[Driftboard](https://github.com/l3lackcurtains/driftboard)** · `Rust · iroh · Automerge · Tauri`  
+  Serverless P2P collaborative whiteboard: offline-first, E2E encrypted images, no backend.
+- **[Gupt](https://github.com/besoeasy/gupt)** · `Vue · Nostr · WebRTC · Electron`  
+  Self-hosted, E2E encrypted messenger on Nostr relays with P2P voice/video calls.
+
+**Nepali developer ecosystem**
+- **[Nepali Dev Toolkit](https://github.com/l3lackcurtains?tab=repositories&q=nepali)** · `TypeScript · Dart`  
+  7 open-source libraries for dates, NLP, tax, geo, ID validation, numbers and units.
+
+**Open-source favorites**
+- **[Flutter for WordPress](https://github.com/l3lackcurtains/flutter-for-wordpress-app)** · `Flutter · Dart`  
+  Cross-platform WordPress news app, my most-starred repo.
+- **[fast-cuda-gpu-dbscan](https://github.com/l3lackcurtains/fast-cuda-gpu-dbscan)** · `C++ · CUDA`  
+  CUDA-DClust+: fast GPU DBSCAN clustering (HiPC 2021).
+
+---
+
 ### Tech Stack
+
+<details>
+<summary>Languages, frameworks, data, AI, blockchain, infra</summary>
+<br>
 
 **Languages**  
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
@@ -86,36 +118,12 @@ A dozen years shipping production systems across AI, fintech, blockchain and dis
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
 ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat&logo=opentelemetry&logoColor=white)
 
----
-
-### Featured Projects
-
-**AI systems**
-- **[Jobs Optima](https://github.com/l3lackcurtains/jobs-optima)** · `Next.js · NestJS · LLM · BullMQ`  
-  AI resume optimizer, job tracker and application pipeline with BYOK.
-- **[trading-ops](https://github.com/l3lackcurtains/trading-ops)** · `Python · Claude Code`  
-  Agentic trading workspace: slash-command scans of stocks, crypto, FX and commodities with structured verdicts.
-- **[Jod](https://github.com/l3lackcurtains/jod)** · `JavaScript · Claude Code`  
-  Engineering workflow plugin for Claude Code: scope fencing, drift alarms and evidence-gated shipping across plan → build → test → review → ship.
-
-**P2P & protocols**
-- **[Driftboard](https://github.com/l3lackcurtains/driftboard)** · `Rust · iroh · Automerge · Tauri`  
-  Serverless P2P collaborative whiteboard: offline-first, E2E encrypted images, no backend.
-- **[Gupt](https://github.com/besoeasy/gupt)** · `Vue · Nostr · WebRTC · Electron`  
-  Self-hosted, E2E encrypted messenger on Nostr relays with P2P voice/video calls.
-
-**Nepali developer ecosystem**
-- **[Nepali Dev Toolkit](https://github.com/l3lackcurtains?tab=repositories&q=nepali)** · `TypeScript · Dart`  
-  7 open-source libraries for dates, NLP, tax, geo, ID validation, numbers and units.
+</details>
 
 ---
 
-### Stats
+### Contributions
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=l3lackcurtains&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=l3lackcurtains&layout=compact&theme=github_dark&hide_border=true" height="165"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=l3lackcurtains&theme=github-dark&hide_border=true" height="165"/>
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%"/>
 </p>
